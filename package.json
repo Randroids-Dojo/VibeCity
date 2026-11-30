@@ -17,7 +17,7 @@
   "dependencies": {
     "@randroids-dojo/vibekit": "github:Randroids-Dojo/VibeKit#4950f9b3a16896dec9fdcb5cc3a1c5accd2e6fc6",
     "@types/three": "^0.184.0",
-    "@upstash/redis": "^1.37.0",
+    "@upstash/redis": "1.41.1",
     "next": "^15.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
